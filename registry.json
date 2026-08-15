@@ -274,6 +274,14 @@
   },
   {
     "repo_url": "https://github.com/SmratJay/strk20-privacy-wallet",
-    "telegram": ["popexenon"]
+    "telegram": [
+      "popexenon"
+    ],
+    "name": "STRK20 Privacy Wallet",
+    "one_liner": "Umbra-grade privacy wallet for Starknet: publish once, receive privately, spend freely.",
+    "category": "Consumer",
+    "team": [
+      "SmratJay"
+    ]
   }
 ]
